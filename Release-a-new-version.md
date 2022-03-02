@@ -1,0 +1,5 @@
+1. Navigate to the [Actions](https://github.com/building-envelope-data/api/actions) tab.
+1. [Draft a new release](https://github.com/building-envelope-data/api/actions/workflows/draft-new-release.yml) with a new version according to [Semantic Versioning](https://semver.org) by running the GitHub action which, in particular, creates a new branch named `release/v*.*.*`, where `*.*.*` is the version, and a corresponding pull request.
+1. Fetch the release branch by running `git fetch` and check it out by running `git checkout release/v*.*.*`, where `*.*.*` is the version.
+1. Prepare the release, in particular, clean the change-log up and add new placeholders for the release to come after this one, add, commit, and push the changes.
+1. [Publish the new release](https://github.com/building-envelope-data/api/actions/workflows/publish-new-release.yml) by merging the release branch into `main` whereby a new pull request from `main` into `develop` is created that you need to merge to finish off.
